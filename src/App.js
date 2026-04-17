@@ -1,21 +1,13 @@
-import Sobre from "./components/Sobre";
+import Header from "./components/Header";
 import Projetos from "./components/Projetos";
-import "./App.css";
+import Sobre from "./components/Sobre";
 
 function App() {
   return (
-    <div className="container">
-      <header>
-        <h1>Kleo Lopes</h1>
-        <p>Desenvolvedora em formação</p>
-      </header>
-
+    <div>
+      <Header />
       <Sobre />
       <Projetos />
-
-      <footer>
-        <p>© 2026 - Kleo Lopes</p>
-      </footer>
     </div>
   );
 }
